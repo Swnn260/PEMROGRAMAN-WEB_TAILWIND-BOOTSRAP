@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Instagram Profile - Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900">
+  <div class="flex">
+    <!-- Sidebar -->
+    <div class="w-64 border-r h-screen p-4 fixed top-0 left-0 bg-white">
+      <h4 class="font-bold text-xl mb-6">Instagram</h4>
+      <ul class="space-y-4">
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">home</span> Home</a></li>
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">search</span> Search</a></li>
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">explore</span> Explore</a></li>
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">movie</span> Reels</a></li>
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">chat</span> Messages</a></li>
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">favorite</span> Notifications</a></li>
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">add_box</span> Create</a></li>
+        <li><a href="#" class="flex items-center text-gray-800"><span class="material-icons mr-3">person</span> Profile</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex-1 max-w-4xl mx-auto p-6 ml-64">
+      <!-- Profile Header -->
+      <div class="flex items-center mb-6">
+        <!-- Foto Profil -->
+        <img src="PP_IG.jpg" alt="Profile Picture"
+          class="w-36 h-36 rounded-full border-4 border-gray-400 object-cover mr-6" />
+        <div class="flex-1">
+          <!-- Username + tombol -->
+          <div class="flex items-center mb-3">
+            <h2 class="text-2xl font-semibold mr-4">siswann_402</h2>
+            <button class="border border-gray-400 text-sm px-3 py-1 rounded mr-2">Edit Profile</button>
+            <button class="border border-gray-400 text-sm px-3 py-1 rounded">View Archive</button>
+          </div>
+          <!-- Stats -->
+          <div class="flex space-x-10 text-center">
+            <div>
+              <span class="block font-bold">10</span>
+              posts
+            </div>
+            <div>
+              <span class="block font-bold">746</span>
+              followers
+            </div>
+            <div>
+              <span class="block font-bold">300</span>
+              following
+            </div>
+          </div>
+          <!-- Bio -->
+          <p class="font-semibold mt-3">Siswan aryadi</p>
+          <p class="text-gray-600">Peace begins in silence.</p>
+        </div>
+      </div>
+
+      <!-- Highlights -->
+      <div class="flex space-x-6 mb-6">
+        <div class="text-center">
+          <img src="FEED_1.jpeg" class="w-20 h-20 rounded-full border-2 border-gray-400 object-cover mx-auto" />
+          <div class="text-sm mt-2">🗿</div>
+        </div>
+        <div class="text-center">
+          <img src="FEED_2.jpeg" class="w-20 h-20 rounded-full border-2 border-gray-400 object-cover mx-auto" />
+          <div class="text-sm mt-2">🌊</div>
+        </div>
+        <div class="text-center">
+          <img src="FEED_3.jpeg" class="w-20 h-20 rounded-full border-2 border-gray-400 object-cover mx-auto" />
+          <div class="text-sm mt-2">☁️</div>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="border-t border-gray-400 flex justify-center space-x-12 mb-4">
+        <a href="#" class="flex items-center py-2 border-t-2 border-black font-medium">
+          <span class="material-icons mr-2">grid_on</span> POSTS
+        </a>
+        <a href="#" class="flex items-center py-2 text-gray-500">
+          <span class="material-icons mr-2">bookmark</span> SAVED
+        </a>
+      </div>
+
+      <!-- Feed Photos -->
+      <div class="grid grid-cols-3 gap-2">
+        <img src="POST-1.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-2.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-3.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-4.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-5.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-6.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-7.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-8.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-9.jpg" class="w-full aspect-square object-cover" />
+        <img src="POST-10.jpg" class="w-full aspect-square object-cover" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Google Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</body>
+</html>
